@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>QA ARENA - Fitness RPG</title>
+    <style>
+        /* ตั้งค่าให้ซ่อนส่วนที่ล้นจอ และใช้สีพื้นหลังเดียวกับแอปเรา */
+        body, html { margin: 0; padding: 0; height: 100%; overflow: hidden; background-color: #0f172a; }
+        .iframe-container {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+        .iframe-container iframe {
+            position: absolute;
+            /* ทริกสำคัญ: ดันเว็บขึ้นไปด้านบน 28px เพื่อให้ป้าย Google ทะลุขอบจอหายไป */
+            top: -28px; 
+            left: 0;
+            width: 100%;
+            /* ชดเชยความสูงที่ดันขึ้นไป เพื่อไม่ให้ขอบล่างแหว่ง */
+            height: calc(100% + 28px); 
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="iframe-container">
+        <!-- เอาลิงก์ Web App (ที่ลงท้ายด้วย /exec) ของคุณ มาใส่ใน src ด้านล่างนี้เลยครับ -->
+        <iframe src="https://script.google.com/macros/s/AKfycbxnkjCFK9YqFa6FbDkHBdeN7w_7QiqjI92HJbHnUpiIC8vGNY0H4NN6KIvGo2pjXIGkxg/exec"></iframe>
+    </div>
+</body>
+</html>
